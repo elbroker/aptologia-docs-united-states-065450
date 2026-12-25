@@ -1,0 +1,13 @@
+# Property Taxes in Lafayette, CO: $3,258 a Year (0.47%)
+
+> The typical homeowner in Lafayette, CO pays $3,258 a year in property taxes, or 0.47% of the value of a typical home ($686,500). That is 4% more than the…
+
+## Key findings
+
+1. How much are property taxes in Lafayette? The median is $3,258 a year, or 0.47% of the home’s value.
+2. Are property taxes high in Lafayette? Owners pay 0.47% of home value, against 0.48% in Colorado and 0.94% nationwide.
+3. How much is property tax on a $300,000 house in Lafayette? About $1,424 a year, or $119 a month, at a rate of 0.47%.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/lafayette-co](https://www.aptologia.com/us/property-tax/lafayette-co)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0

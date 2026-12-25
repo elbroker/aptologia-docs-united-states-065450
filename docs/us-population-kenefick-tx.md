@@ -1,0 +1,14 @@
+# Kenefick, TX Population 2025: 860
+
+> Kenefick, TX had 860 residents on July 1, 2025, up 38.7% (240) since 2020.
+
+## Key figures
+
+1. What is the population of Kenefick, TX? 860 as of July 1, 2025.
+2. Is Kenefick growing? Yes. It gained 240 people from 2020 to 2025, +38.7%.
+3. What is the median household income in Kenefick? $73,750 a year.
+4. Kenefick, TX had 860 residents on July 1, 2025, up 38.7% (240) since 2020.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/population/kenefick-tx](https://www.aptologia.com/us/population/kenefick-tx)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
