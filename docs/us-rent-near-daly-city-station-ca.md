@@ -1,0 +1,13 @@
+# Apartments for Rent Near Daly City Station: 35
+
+> 35 rentals within 0.5 miles of Daly City Station in San Francisco, CA. The typical rent is $2,976 a month; a 1-bedroom is $2,913. Close enough to walk to…
+
+## At a glance
+
+1. How close are these rentals to Daly City Station? The closest is 0.1 miles away and half of the ones shown are within 0.4 miles in a straight line, about a 8-minute walk.
+2. How much is a 1-bedroom near Daly City Station? $2,913 a month, the median of 18 one-bedroom rentals.
+3. How much is rent near Daly City Station? The typical rent within 0.5 miles is $2,976 a month, the median of 35 listings in December 2026.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/near/daly-city-station-ca](https://www.aptologia.com/us/rent/near/daly-city-station-ca)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
